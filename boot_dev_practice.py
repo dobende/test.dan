@@ -14,12 +14,11 @@ def calculate_primary_stats(armor_bonus, modifier):
 
 def test(modifier):
     print(f"Character has {calculate_health(modifier)} max health.")
-    
-def jim(armor_bonus, modifier):   
-    print(f"Character has {calculate_primary_stats(armor_bonus, modifier)} primary stats.")
+
+    print(f"Character has {calculate_primary_stats(3,8)} primary stats.")
 
 def main():
     test(10)
-    jim(3,8)
+    
 
 main()
